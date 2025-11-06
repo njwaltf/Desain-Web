@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="unj.png" type="image/x-icon">
+</head>
+
+<body>
+    <a href="index.html">Balik</a>
+    <h1>About You</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit explicabo, reiciendis dolorum tempora
+        voluptates ipsam non impedit necessitatibus commodi doloribus aperiam odit placeat fugit perspiciatis fugiat eos
+        sapiente autem earum?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente accusamus blanditiis ipsa, voluptatibus,
+        quaerat officia autem obcaecati nulla iure alias id aperiam! Obcaecati voluptates recusandae, earum architecto
+        laboriosam delectus rem.</p>
+    <!-- table -->
+    <table border="2" style="text-align: center;">
+        <tr>
+            <th style="width: 100px; height: 28px;">Nama</th>
+            <th style="width: 100px;">Prodi</th>
+            <th style="width: 100px;">Nim</th>
+        </tr>
+        <tr>
+            <td>najwa</td>
+            <td>PTIK</td>
+            <td>1512624023</td>
+        </tr>
+        <tr>
+            <td>najwa</td>
+            <td>PVTELKA</td>
+            <td>1512624023</td>
+        </tr>
+        <tr>
+            <td>najwa</td>
+            <td>STI</td>
+            <td>1512624023</td>
+        </tr>
+    </table>
+    <article>
+        <p>hubungi saya</p>
+        <form action="https://httpbin.org/post" method="post">
+            <legend>
+                <label for="name">Nama Lengkap</label> <br>
+                <input type="text" id="name" name="name" placeholder="Masukan nama lengkap" required> <br><br>
+                <label for="prodi">Prodi</label><br>
+                <select name="" id="prodi">
+                    <optgroup label="ft">
+                        <option value="ptik" selected>Pendidikan Teknik Informatika dan Komputer</option>
+                        <option value="ptelka">Pendidikan Teknik Elektro</option>
+                        <option value="ptel">Pendidikan Teknik Elektronika</option>
+                        <option value="tro">Teknologi Rekayasa Otomasi</option>
+                        <option value="si">Sistem Informasi</option>
+                    </optgroup>
+                    <optgroup label="fmipa">
+                        <option value="ilkomp">Ilmu Komputer</option>
+                        <option value="mtk">Matematika</option>
+                        <option value="fisika">Fisika</option>
+                    </optgroup>
+                </select> <br><br>
+                <label for="telp">Nomor telpon</label>
+                <input type="number" id="telp" name="telp" placeholder="08xx-xxxx-xxxx"
+                    pattern="[0-9]{4}[0-9]{4}[0-9]{4}" required> <br><br>
+                <label for="email">Email :</label><br>
+                <input type="email" id="email" name="email" placeholder="mail@gmail.com"> <br><br>
+                <label for="pesan">Pesan :</label><br>
+                <textarea id="pesan" name="" id="" cols="30" rows="10" placeholder="masukan pesan"></textarea><br><br>
+                <label for="">Program Studi</label>
+                <input list="list-prodi" name="prodi" id="s">
+                <datalist id="list-prodi">
+                    <option value="Pendidikan Teknik Informatika dan Komputer"></option>
+                    <option value="Pendidikan Teknik Elektro"></option>
+                    <option value="Pendidikan Teknik Elektronika"></option>
+                    <option value="Teknologi Rekayasa Otomasi"></option>
+                    <option value="Sistem Informasi"></option>
+                </datalist> <br><br>
+                <button type="submit">Submit</button>
+                <button type="submit" formaction="https://httpbin.org/post">post</button>
+                <button type="reset">Reset</button>
+            </legend>
+        </form>
+    </article>
+</body>
+
+</html>
